@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Farm Operation Tracking - Camarines Norte</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1 id="siteTitle">🚜 Farm Operation Tracking - Camarines Norte</h1>
+  </header>
+
+  <main class="container">
+    <!-- Dashboard -->
+    <section class="dashboard">
+      <div class="card pending-card">
+        <h3>Pending</h3>
+        <p id="pendingCount">0</p>
+      </div>
+      <div class="card ongoing-card">
+        <h3>On-Going</h3>
+        <p id="ongoingCount">0</p>
+      </div>
+      <div class="card completed-card">
+        <h3>Completed</h3>
+        <p id="completedCount">0</p>
+      </div>
+    </section>
+
+    <!-- Service Form -->
+    <form id="serviceForm">
+      <input type="text" id="serviceType" placeholder="Service Type" required>
+      <input type="text" id="clientName" placeholder="Client Name" required>
+      <input type="text" id="operatorName" placeholder="Operator Name" required>
+
+      <fieldset class="location-group">
+        <legend>Location</legend>
+        <input type="text" id="street" placeholder="Street" required>
+        <input type="text" id="barangay" placeholder="Barangay" required>
+        <input type="text" id="municipality" placeholder="Municipality" required>
+      </fieldset>
+
+      <button type="submit">Add Service</button>
+    </form>
+
+    <!-- Table -->
+    <table>
+      <thead>
+        <tr>
+          <th rowspan="2">ID</th>
+          <th rowspan="2">Service</th>
+          <th rowspan="2">Client</th>
+          <th rowspan="2">Operator</th>
+          <th colspan="3">Location</th>
+          <th rowspan="2">Status</th>
+          <th rowspan="2">Completed Date</th>
+          <th rowspan="2">Actions</th>
+        </tr>
+        <tr>
+          <th>Street</th>
+          <th>Barangay</th>
+          <th>Municipality</th>
+        </tr>
+      </thead>
+      <tbody id="serviceTable"></tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>© 2025 Farm Operation Tracking - Camarines Norte</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
